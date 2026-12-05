@@ -1,0 +1,3 @@
+<resources>
+    <string name="a11y_desc">Blocks apps that are not on your allowed list while a focus session is running.</string>
+</resources>
